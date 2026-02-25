@@ -33,7 +33,7 @@ export default function ThoughtGenerator() {
   const fetchThought = useCallback(async () => {
     setLoading(true);
     try {
-      const res = await fetch('http://localhost:5000/api/thought', { signal: AbortSignal.timeout(3000) });
+      const res = await fetch(`${import.meta.env.VITE_API_URL || ''}/api/thought`, { signal: AbortSignal.timeout(3000) });
       const data = await res.json();
       setThought(data.thought);
       setOnline(true);
