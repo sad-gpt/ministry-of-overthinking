@@ -2,6 +2,8 @@
 
 A satirical, fully interactive web application for the fictional "Ministry of Overthinking" — a government body dedicated to the art of worrying too much.
 
+Live site: https://ministry-of-overthinking.vercel.app
+
 ---
 
 ## Table of Contents
